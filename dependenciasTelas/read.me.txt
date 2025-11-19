@@ -1,0 +1,7 @@
+Instruções para execução das telas:
+
+As telas foram desenvolvidas utilizando Java Swing, que é parte da biblioteca padrão do Java (JDK). Não são necessárias dependências externas (.jar) para a compilação e execução das telas.
+
+Para executar, basta compilar o projeto e rodar o método main() das seguintes classes:
+- br.edu.cs.poo.ac.telas.TelaCliente
+- br.edu.cs.poo.ac.telas.TelaEquipamento
